@@ -15,8 +15,3 @@ The entire stack is running on the same host and is logically separated by conta
 1. I don't have social media and I wanted to make it easy for anyone to view my photos without all the social media noise.
 2. I wanted a place where I could control how my photos are presented and show them in a layout/style that I like.
 3. No likes, comments or followers, I just wanted pure visuals.
-
-
-## Admin Mode Demo
-
-https://github.com/user-attachments/assets/04c8c90e-9aa8-4973-9ad1-831f7fe8575c
